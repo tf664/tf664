@@ -14,7 +14,7 @@
 ### N'Abend!
 
 Ich bin ein dualer Student in **Informatik** an der **IU in Düsseldorf** und arbeite bei Babtec GmbH
-In meiner Freizeit arbeite ich an zufälligen/verschiedenen kleinen Projekten oder lerne neue Technik mit größeren Fokus auf IT-Sicherheit und retro Design.
+In meiner Freizeit arbeite ich an zufälligen/verschiedenen kleinen Projekten.
 
 ### About Me
 
@@ -77,10 +77,6 @@ In meiner Freizeit arbeite ich an zufälligen/verschiedenen kleinen Projekten od
 [![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)](#)
 [![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white)](#)
 ![Android Studio](https://img.shields.io/badge/-Android%20Studio-05122A?style=flat&logo=android-studio&logoColor=3DDC84)
-[![GameMaker](https://img.shields.io/badge/GameMaker-000?logo=gamemaker&logoColor=fff)](#)
-
-[![NuGet](https://img.shields.io/badge/NuGet-004880?logo=nuget&logoColor=fff)](#)
-[![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
 
 <p align="center">
 <a href="https://github.com/tf664">
@@ -91,7 +87,6 @@ In meiner Freizeit arbeite ich an zufälligen/verschiedenen kleinen Projekten od
 
 ### Kontakt
 
-- 📯 LinkedIn: [bald](https://linkedin.com/in/placeholder)
 - ▶️ Playstore: [Krowa Studios](https://play.google.com/store/apps/developer?id=Krowa+Studios&utm_source=emea_Med)
 
 <br>
@@ -106,7 +101,7 @@ In meiner Freizeit arbeite ich an zufälligen/verschiedenen kleinen Projekten od
 ### Hello there!
 
 I'm a dual student in **Computer Science** at **IU International University in Düsseldorf**, working at **Babtec GmbH** alongside my studies.
-In my free time, I occasionally build small projects focusing mostly on retro design and IT-security
+In my free time, I occasionally build small projects.
 
 ### About Me
 
@@ -168,10 +163,6 @@ In my free time, I occasionally build small projects focusing mostly on retro de
 [![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)](#)
 [![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white)](#)
 ![Android Studio](https://img.shields.io/badge/-Android%20Studio-05122A?style=flat&logo=android-studio&logoColor=3DDC84)
-[![GameMaker](https://img.shields.io/badge/GameMaker-000?logo=gamemaker&logoColor=fff)](#)
-
-[![NuGet](https://img.shields.io/badge/NuGet-004880?logo=nuget&logoColor=fff)](#)
-[![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
 
 <p align="center">
 <a href="https://github.com/tf664">
@@ -184,9 +175,3 @@ In my free time, I occasionally build small projects focusing mostly on retro de
 
 - 📯 LinkedIn: [yet to come](https://linkedin.com/in/placeholder)
 - ▶️ Playstore: [Krowa Studios](https://play.google.com/store/apps/developer?id=Krowa+Studios&utm_source=emea_Med)
-
----
-
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3pnbG51dXZkcjNwMjNncTR6MGVuaGE3NmNrZjA4YWduMHo4eDBmNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GcntJ8502JIXIqp7u9/giphy.gif" width="450" alt="Footer" />
-</p>
